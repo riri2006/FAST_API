@@ -1,0 +1,43 @@
+
+{
+    "C001": {
+        "name": "The Coffee House",
+        "city": "Mumbai",
+        "rating": 4.5,
+        "cuisine": "Italian",
+        "speciality": "Cappuccino",
+        "price_for_two": 500
+    },
+    "C002": {
+        "name": "Cafe Mocha",
+        "city": "Pune",
+        "rating": 4.2,
+        "cuisine": "Continental",
+        "speciality": "Cold Coffee",
+        "price_for_two": 400
+    },
+    "C003": {
+        "name": "Brew Berry",
+        "city": "Delhi",
+        "rating": 4.7,
+        "cuisine": "American",
+        "speciality": "Chocolate Brownie",
+        "price_for_two": 600
+    },
+    "C004": {
+        "name": "Cafe Delight",
+        "city": "Bangalore",
+        "rating": 4.0,
+        "cuisine": "Indian",
+        "speciality": "Masala Tea",
+        "price_for_two": 300
+    },
+    "C005": {
+        "name": "The Daily Grind",
+        "city": "Kolkata",
+        "rating": 4.3,
+        "cuisine": "French",
+        "speciality": "Croissant",
+        "price_for_two": 450
+    }
+}
