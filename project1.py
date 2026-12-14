@@ -17,3 +17,11 @@ def Get():
 def View():
     data=load_data()
     return data
+
+@app.get("/view/{cafe_id}")
+def ViewCafe(cafe_id=str):
+    data=load_data()
+    if cafe_id in data:
+        return data[cafe_id]
+    else:
+        return{"error":"Cafe not found"}
