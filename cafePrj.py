@@ -1,4 +1,4 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException, Path, Query
 import json
 
 app=FastAPI()
@@ -19,9 +19,14 @@ def View():
     return data
 
 @app.get("/view/{cafe_id}")
-def ViewCafe(cafe_id=str):
+def ViewCafe(cafe_id:str=Path(
+    ..., 
+    description='ID of cafes stored in DB',
+    example='C001'
+)):
     data=load_data()
     if cafe_id in data:
         return data[cafe_id]
-    else:
-        return{"error":"Cafe not found"}
+
+    raise HTTPException(status_code=404, detail="WRONG CAFE ID")
+
