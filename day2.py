@@ -8,4 +8,4 @@ def home():
 
 @app.get("/about")
 def about():
-    return {"name": "Riddhi"}
+    return {"name": "Riddhi","age":"21"}
