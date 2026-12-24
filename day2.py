@@ -1,5 +1,4 @@
 from fastapi import FastAPI
-
 app = FastAPI()
 
 @app.get("/")
@@ -8,4 +7,4 @@ def home():
 
 @app.get("/about")
 def about():
-    return {"name": "Riddhi","age":"21"}
+    return {"name": "Riddhi"}
